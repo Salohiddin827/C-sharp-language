@@ -1,0 +1,15 @@
+/Users/bekmirzayevsalohiddin/Documents/GitHub/C-sharp-language/MyApp/bin/Debug/net9.0/MyApp
+/Users/bekmirzayevsalohiddin/Documents/GitHub/C-sharp-language/MyApp/bin/Debug/net9.0/MyApp.deps.json
+/Users/bekmirzayevsalohiddin/Documents/GitHub/C-sharp-language/MyApp/bin/Debug/net9.0/MyApp.runtimeconfig.json
+/Users/bekmirzayevsalohiddin/Documents/GitHub/C-sharp-language/MyApp/bin/Debug/net9.0/MyApp.dll
+/Users/bekmirzayevsalohiddin/Documents/GitHub/C-sharp-language/MyApp/bin/Debug/net9.0/MyApp.pdb
+/Users/bekmirzayevsalohiddin/Documents/GitHub/C-sharp-language/MyApp/obj/Debug/net9.0/MyApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/bekmirzayevsalohiddin/Documents/GitHub/C-sharp-language/MyApp/obj/Debug/net9.0/MyApp.AssemblyInfoInputs.cache
+/Users/bekmirzayevsalohiddin/Documents/GitHub/C-sharp-language/MyApp/obj/Debug/net9.0/MyApp.AssemblyInfo.cs
+/Users/bekmirzayevsalohiddin/Documents/GitHub/C-sharp-language/MyApp/obj/Debug/net9.0/MyApp.csproj.CoreCompileInputs.cache
+/Users/bekmirzayevsalohiddin/Documents/GitHub/C-sharp-language/MyApp/obj/Debug/net9.0/MyApp.sourcelink.json
+/Users/bekmirzayevsalohiddin/Documents/GitHub/C-sharp-language/MyApp/obj/Debug/net9.0/MyApp.dll
+/Users/bekmirzayevsalohiddin/Documents/GitHub/C-sharp-language/MyApp/obj/Debug/net9.0/refint/MyApp.dll
+/Users/bekmirzayevsalohiddin/Documents/GitHub/C-sharp-language/MyApp/obj/Debug/net9.0/MyApp.pdb
+/Users/bekmirzayevsalohiddin/Documents/GitHub/C-sharp-language/MyApp/obj/Debug/net9.0/MyApp.genruntimeconfig.cache
+/Users/bekmirzayevsalohiddin/Documents/GitHub/C-sharp-language/MyApp/obj/Debug/net9.0/ref/MyApp.dll
